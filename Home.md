@@ -1,0 +1,3 @@
+|SL.NO|NAME|ADDRESS|HOBBIES|PHOTO|
+|-----|----|-------|-------|-----|
+|1|PRAVEEN|CHIKODI|TRAVELING|
